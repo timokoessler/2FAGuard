@@ -7,15 +7,28 @@ namespace Guard.WPF.Core.Export
         internal static string GetUri(TOTPTokenHelper token)
         {
             DBTOTPToken dBToken = token.dBToken;
-            string uri = $"otpauth://totp/{Uri.EscapeDataString(dBToken.Issuer)}";
+            bool hasIssuer = !string.IsNullOrEmpty(dBToken.Issuer);
+            string uri = "otpauth://totp/";
 
-            if (token.Username != null)
+            if (hasIssuer)
             {
-                uri += $":{Uri.EscapeDataString(token.Username)}";
+                uri += Uri.EscapeDataString(dBToken.Issuer);
+                if (token.Username != null)
+                {
+                    uri += $":{Uri.EscapeDataString(token.Username)}";
+                }
+            }
+            else
+            {
+                // The label must not be empty
+                uri += Uri.EscapeDataString(token.Username ?? "???");
             }
 
             uri += $"?secret={token.DecryptedSecret}";
-            uri += $"&issuer={Uri.EscapeDataString(dBToken.Issuer)}";
+            if (hasIssuer)
+            {
+                uri += $"&issuer={Uri.EscapeDataString(dBToken.Issuer)}";
+            }
 
             string? algo = dBToken.Algorithm?.ToString();
             if (algo != null)

@@ -10,7 +10,7 @@ namespace Guard.WPF.Core.Import
     /// </summary>
     class OTPUriParser
     {
-        internal static OTPUri Parse(string uriString, bool allowMissingIssuer = false)
+        internal static OTPUri Parse(string uriString)
         {
             ArgumentNullException.ThrowIfNull(uriString);
 
@@ -121,10 +121,8 @@ namespace Guard.WPF.Core.Import
                 }
             }
 
-            if (!allowMissingIssuer && string.IsNullOrEmpty(otpUri.Issuer))
-            {
-                throw new Exception($"Missing issuer in URI");
-            }
+            // The issuer is optional
+            otpUri.Issuer ??= "";
 
             if (string.IsNullOrEmpty(otpUri.Secret))
             {

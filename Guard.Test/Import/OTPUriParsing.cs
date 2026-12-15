@@ -72,11 +72,13 @@ namespace Guard.Test.Import
         }
 
         [Fact]
-        public void ParseInvalidUri()
+        public void ParseUriWithoutIssuer()
         {
             string uri = "otpauth://totp/ExampleUser?secret=SECRET&algorithm=SHA256";
-            Exception ex = Assert.Throws<Exception>(() => OTPUriParser.Parse(uri));
-            Assert.Equal("Missing issuer in URI", ex.Message);
+            OTPUri otpUri = OTPUriParser.Parse(uri);
+            Assert.Equal("ExampleUser", otpUri.Account);
+            Assert.Equal("", otpUri.Issuer);
+            Assert.Equal("SECRET", otpUri.Secret);
         }
 
         [Fact]

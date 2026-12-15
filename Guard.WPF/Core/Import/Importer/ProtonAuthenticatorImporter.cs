@@ -101,11 +101,7 @@ namespace Guard.WPF.Core.Import.Importer
             {
                 if (entry.Content.EntryType.ToLowerInvariant() == "totp")
                 {
-                    OTPUri otpUri = OTPUriParser.Parse(entry.Content.Uri, true);
-                    if (string.IsNullOrEmpty(otpUri.Issuer))
-                    {
-                        otpUri.Issuer = "";
-                    }
+                    OTPUri otpUri = OTPUriParser.Parse(entry.Content.Uri);
 
                     DBTOTPToken dbToken = OTPUriParser.ConvertToDBToken(otpUri);
 
