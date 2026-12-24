@@ -326,4 +326,8 @@
     <system:String x:Key="i.unsupported.vcpp.download">Laadi alla</system:String>
     <system:String x:Key="i.unsupported.olderversion.title">Rakenduse versioon on aegunud</system:String>
     <system:String x:Key="i.unsupported.olderversion.content">Sa kasutad 2FAGuardi aegunud versiooni. Sa ei saa avada andmeid, mis on muudetud uuema versiooniga. Selliste andmete kasutamiseks palun uuenda rakendus.</system:String>
+
+    <system:String x:Key="i.protocol.title">Add token?</system:String>
+    <system:String x:Key="i.protocol.content">A link wants to add the following token. Only continue if you expected this.</system:String>
+    <system:String x:Key="i.protocol.add">Add</system:String>
 </ResourceDictionary>

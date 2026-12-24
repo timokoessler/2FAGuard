@@ -331,4 +331,8 @@
     <system:String x:Key="i.unsupported.vcpp.download">تنزيل</system:String>
     <system:String x:Key="i.unsupported.olderversion.title">إصدار التطبيق قديم</system:String>
     <system:String x:Key="i.unsupported.olderversion.content">أنت تستخدم إصدارًا قديمًا من 2FAGuard. لا يمكن فتح البيانات التي تم تحريرها باستخدام إصدار أحدث من التطبيق. يرجى تحديث التطبيق لاستخدام البيانات.</system:String>
+
+    <system:String x:Key="i.protocol.title">Add token?</system:String>
+    <system:String x:Key="i.protocol.content">A link wants to add the following token. Only continue if you expected this.</system:String>
+    <system:String x:Key="i.protocol.add">Add</system:String>
 </ResourceDictionary>

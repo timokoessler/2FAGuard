@@ -59,6 +59,11 @@
 				  Enabled="false"
 				  DisplayName="2FAGuardApp" />
 			</desktop:Extension>
+			<uap:Extension Category="windows.protocol">
+				<uap:Protocol Name="otpauth">
+					<uap:DisplayName>2FAGuard</uap:DisplayName>
+				</uap:Protocol>
+			</uap:Extension>
 		</Extensions>
     </Application>
   </Applications>

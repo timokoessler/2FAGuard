@@ -17,12 +17,6 @@
           "Konscious.Security.Cryptography.Blake2": "1.1.1"
         }
       },
-      "Microsoft.NET.ILLink.Tasks": {
-        "type": "Direct",
-        "requested": "[10.0.14, )",
-        "resolved": "10.0.14",
-        "contentHash": "YlTamXppEQls6DYWt7RdUuwWDb0lyw/vXCaGeQpLCpsLmfwGuCkOz/vIGgMTV7ECsJcavkCOkxZXv9s8rdAHkQ=="
-      },
       "NSec.Cryptography": {
         "type": "Direct",
         "requested": "[26.4.0, )",

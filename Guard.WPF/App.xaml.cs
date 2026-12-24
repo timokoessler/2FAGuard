@@ -17,7 +17,7 @@ namespace Guard.WPF
     {
         private Mutex? singleInstanceMutex;
         private bool autostart = false;
-
+        private string? protocolLink;
 
         protected override async void OnStartup(StartupEventArgs e)
         {
@@ -48,6 +48,8 @@ namespace Guard.WPF
             Log.Init();
             SettingsManager.Init();
             I18n.Init();
+
+            protocolLink ??= e.Args.FirstOrDefault(OtpAuthLinkHandler.IsOtpAuthLink);
 
             if (!notAlreadyRunning)
             {
@@ -105,6 +107,11 @@ namespace Guard.WPF
                 catch (Exception ex)
                 {
                     Log.Logger.Error("Failed to focus existing instance: {0}", ex.Message);
+                }
+
+                if (protocolLink != null && IPC.SendLink(protocolLink))
+                {
+                    focusedOtherProcess = true;
                 }
 
                 if (!focusedOtherProcess)
@@ -181,6 +188,11 @@ namespace Guard.WPF
             {
                 autostart = e.Args != null && e.Args.Contains("--autostart");
             }
+            if (protocolLink != null)
+            {
+                OtpAuthLinkHandler.Enqueue(protocolLink);
+            }
+
             MainWindow mainWindow = new(autostart);
             mainWindow.Show();
         }
@@ -197,6 +209,10 @@ namespace Guard.WPF
             if (e != null && e.Kind == ActivationKind.StartupTask)
             {
                 autostart = true;
+            }
+            else if (e is IProtocolActivatedEventArgs protocolArgs)
+            {
+                protocolLink = protocolArgs.Uri.OriginalString;
             }
         }
 

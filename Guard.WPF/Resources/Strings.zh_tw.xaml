@@ -326,4 +326,8 @@
     <system:String x:Key="i.unsupported.vcpp.download">下載</system:String>
     <system:String x:Key="i.unsupported.olderversion.title">應用程式版本過時</system:String>
     <system:String x:Key="i.unsupported.olderversion.content">您正在使用2FAGuard的過時版本。使用較新版本的應用程式編輯的資料無法打開。請更新應用程式以使用資料。</system:String>
+
+    <system:String x:Key="i.protocol.title">Add token?</system:String>
+    <system:String x:Key="i.protocol.content">A link wants to add the following token. Only continue if you expected this.</system:String>
+    <system:String x:Key="i.protocol.add">Add</system:String>
 </ResourceDictionary>

@@ -326,4 +326,8 @@
     <system:String x:Key="i.unsupported.vcpp.download">Λήψη</system:String>
     <system:String x:Key="i.unsupported.olderversion.title">Παρωχημένη έκδοση εφαρμογής</system:String>
     <system:String x:Key="i.unsupported.olderversion.content">Χρησιμοποιείτε μια παρωχημένη έκδοση του 2FAGuard. Τα δεδομένα που έχουν ήδη επεξεργαστεί με μια νεότερη έκδοση της εφαρμογής δεν μπορούν να ανοιχτούν. Ενημερώστε την εφαρμογή για να χρησιμοποιήσετε τα δεδομένα.</system:String>
+
+    <system:String x:Key="i.protocol.title">Add token?</system:String>
+    <system:String x:Key="i.protocol.content">A link wants to add the following token. Only continue if you expected this.</system:String>
+    <system:String x:Key="i.protocol.add">Add</system:String>
 </ResourceDictionary>

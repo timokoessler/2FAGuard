@@ -140,6 +140,9 @@ namespace Guard.WPF
             }
             currentPageName = e.Page.GetType().Name;
             UpdatePageTitle(currentPageName.ToLowerInvariant());
+
+            // Navigation pages are only used after login
+            Dispatcher.InvokeAsync(OtpAuthLinkHandler.ProcessPending);
         }
 
         /// <summary>

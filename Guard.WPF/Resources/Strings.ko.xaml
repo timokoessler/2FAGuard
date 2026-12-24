@@ -328,4 +328,8 @@
     <system:String x:Key="i.unsupported.vcpp.download">다운로드</system:String>
     <system:String x:Key="i.unsupported.olderversion.title">구식 앱 버전</system:String>
     <system:String x:Key="i.unsupported.olderversion.content">오래된 버전의 2FAGuard를 사용 중입니다. 최신 버전의 앱으로 이미 편집된 데이터는 열 수 없습니다. 데이터를 사용하려면 앱을 업데이트해 주세요</system:String>
+
+    <system:String x:Key="i.protocol.title">Add token?</system:String>
+    <system:String x:Key="i.protocol.content">A link wants to add the following token. Only continue if you expected this.</system:String>
+    <system:String x:Key="i.protocol.add">Add</system:String>
 </ResourceDictionary>

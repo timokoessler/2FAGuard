@@ -27,6 +27,11 @@ namespace Guard.Core.Storage
             tokens = db.GetCollection<DBTOTPToken>("tokens");
         }
 
+        public static bool IsInitialized()
+        {
+            return tokens != null;
+        }
+
         public static void Deinit()
         {
             if (db == null)

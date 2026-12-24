@@ -326,4 +326,8 @@
     <system:String x:Key="i.unsupported.vcpp.download">ダウンロード</system:String>
     <system:String x:Key="i.unsupported.olderversion.title">古いバージョンです</system:String>
     <system:String x:Key="i.unsupported.olderversion.content">2FAGuardの古いバージョンを使用中です。新しいバージョンで編集されたデータは開くことができません。使用するためにアップデートしてください。</system:String>
+
+    <system:String x:Key="i.protocol.title">Add token?</system:String>
+    <system:String x:Key="i.protocol.content">A link wants to add the following token. Only continue if you expected this.</system:String>
+    <system:String x:Key="i.protocol.add">Add</system:String>
 </ResourceDictionary>

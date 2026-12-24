@@ -326,4 +326,8 @@
     <system:String x:Key="i.unsupported.vcpp.download">Йөкләү</system:String>
     <system:String x:Key="i.unsupported.olderversion.title">Кушымтаның юрамасы иске</system:String>
     <system:String x:Key="i.unsupported.olderversion.content">Сез 2FAGuard'ның искергән юрамасын кулланасыз. Кушымтаның яңарак версиясе белән үзгәртелгән мәгълүматларны ачып булмый. Мәгълүматларны куллану өчен, кушымтаны яңартыгыз.</system:String>
+
+    <system:String x:Key="i.protocol.title">Add token?</system:String>
+    <system:String x:Key="i.protocol.content">A link wants to add the following token. Only continue if you expected this.</system:String>
+    <system:String x:Key="i.protocol.add">Add</system:String>
 </ResourceDictionary>

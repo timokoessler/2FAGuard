@@ -326,4 +326,8 @@
     <system:String x:Key="i.unsupported.vcpp.download">Prenos</system:String>
     <system:String x:Key="i.unsupported.olderversion.title">Zastarela različica aplikacije</system:String>
     <system:String x:Key="i.unsupported.olderversion.content">Uporabljate zastarelo različico aplikacije 2FAGuard. Podatkov, ki so bili že urejeni z novejšo različico aplikacije, ni mogoče odpreti. Posodobite aplikacijo, da bo lahko uporabljala podatke.</system:String>
+
+    <system:String x:Key="i.protocol.title">Add token?</system:String>
+    <system:String x:Key="i.protocol.content">A link wants to add the following token. Only continue if you expected this.</system:String>
+    <system:String x:Key="i.protocol.add">Add</system:String>
 </ResourceDictionary>

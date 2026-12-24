@@ -313,6 +313,10 @@
     <system:String x:Key="i.running.title">App wird bereits ausgeführt</system:String>
     <system:String x:Key="i.running.content">Diese App kann nur einmal gleichzeitig ausgeführt werden.</system:String>
     <system:String x:Key="i.running.exit">Beenden</system:String>
+
+    <system:String x:Key="i.protocol.title">Token hinzufügen?</system:String>
+    <system:String x:Key="i.protocol.content">Ein Link möchte den folgenden Token hinzufügen. Fahre nur fort, wenn du das erwartet hast.</system:String>
+    <system:String x:Key="i.protocol.add">Hinzufügen</system:String>
     <system:String x:Key="i.error.unhandled.github">Vielen Dank für deine Meldung! Wenn du möchtest, erstelle gerne ein Issue auf GitHub, um über den Fortschritt informiert zu werden.</system:String>
     <system:String x:Key="i.error.unhandled.github.open">Issue erstellen</system:String>
 

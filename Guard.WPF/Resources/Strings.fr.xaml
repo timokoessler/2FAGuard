@@ -326,4 +326,8 @@
     <system:String x:Key="i.unsupported.vcpp.download">Télécharger</system:String>
     <system:String x:Key="i.unsupported.olderversion.title">Version de l'application obsolète</system:String>
     <system:String x:Key="i.unsupported.olderversion.content">Vous utilisez une version obsolète de 2FAGuard. Les données qui ont déjà été modifiées avec une version plus récente de l'application ne peuvent pas être ouvertes. Veuillez mettre à jour l'application pour utiliser les données.</system:String>
+
+    <system:String x:Key="i.protocol.title">Add token?</system:String>
+    <system:String x:Key="i.protocol.content">A link wants to add the following token. Only continue if you expected this.</system:String>
+    <system:String x:Key="i.protocol.add">Add</system:String>
 </ResourceDictionary>
