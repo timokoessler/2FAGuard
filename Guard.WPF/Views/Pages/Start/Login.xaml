@@ -17,13 +17,13 @@
         <StackPanel HorizontalAlignment="Center">
             <svgc:SvgViewbox
                 x:Name="HeaderLogo"
-                Width="200"
-                Margin="0,45,0,0"
+                Width="170"
+                Margin="0,60,0,0"
                 HorizontalAlignment="Center"
                 Source="pack://application:,,,/Assets/logo.svg" />
             <ui:TextBlock
                 x:Name="HeaderTitle"
-                Margin="0,20,0,0"
+                Margin="0,35,0,0"
                 FontSize="32"
                 FontWeight="SemiBold"
                 Text="{DynamicResource i.title}"
