@@ -98,9 +98,7 @@ namespace Guard.Core
 
         public static bool IsSupportedArchitecture()
         {
-            return RuntimeInformation.ProcessArchitecture
-                is Architecture.X64
-                    or Architecture.Arm64;
+            return RuntimeInformation.ProcessArchitecture is Architecture.X64 or Architecture.Arm64;
         }
 
         // Architecture of the process (not the OS): "x64" or "arm64"

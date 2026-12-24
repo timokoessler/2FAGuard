@@ -58,7 +58,7 @@ namespace Guard.Core.Security.WebAuthn.entities
                 var certBlock = Marshal.PtrToStructure<RawWebAuthnX5C>(pos);
                 var data = new byte[certBlock.DataBytes];
                 Marshal.Copy(certBlock.Data, data, 0, certBlock.DataBytes);
-                var decoded = new X509Certificate2(data);
+                var decoded = X509CertificateLoader.LoadCertificate(data);
                 certs.Add(decoded);
                 pos += x5cStep;
             }

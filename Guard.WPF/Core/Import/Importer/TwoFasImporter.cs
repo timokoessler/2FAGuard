@@ -81,7 +81,7 @@ namespace Guard.WPF.Core.Import.Importer
 
                 string issuer;
 
-                if (service.OTP?.Issuer != null && service.OTP.Issuer.Length > 0)
+                if (service.OTP.Issuer != null && service.OTP.Issuer.Length > 0)
                 {
                     issuer = service.OTP.Issuer;
                 }
@@ -99,15 +99,15 @@ namespace Guard.WPF.Core.Import.Importer
                     throw new Exception("Invalid 2FAS backup: No secret found");
                 }
 
-                string tokenType = service.OTP?.TokenType?.ToLowerInvariant() ?? "totp";
+                string tokenType = service.OTP.TokenType?.ToLowerInvariant() ?? "totp";
                 if (tokenType != "totp" && tokenType != "steam")
                 {
-                    if (service.OTP?.TokenType?.ToLowerInvariant() == "hotp")
+                    if (tokenType == "hotp")
                     {
                         throw new Exception(I18n.GetString("i.import.hotp.notsupported"));
                     }
                     throw new Exception(
-                        $"Only TOTP tokens are supported. Backup contains {service.OTP?.TokenType} token."
+                        $"Only TOTP tokens are supported. Backup contains {service.OTP.TokenType} token."
                     );
                 }
 
@@ -132,7 +132,7 @@ namespace Guard.WPF.Core.Import.Importer
                     CreationTime = DateTime.Now,
                 };
 
-                if (!string.IsNullOrEmpty(service.OTP?.Account))
+                if (!string.IsNullOrEmpty(service.OTP.Account))
                 {
                     dbToken.EncryptedUsername = encryption.EncryptStringToBytes(
                         service.OTP.Account
